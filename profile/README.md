@@ -3,7 +3,7 @@
 **非凸科技官方开源组织 — 以 Rust 打造高性能系统与 AI 金融桌面应用。**  
 *Official open-source organization of Nonconvex Tech — High-performance systems & AI-native financial apps, crafted in Rust.*
 
-[官网 Website](https://ft.tech) · [FtAi 平台](https://ftai.chat/) · [FtShare 金融 Agent 社区](https://github.com/FtShare-Lab)
+[官网 Website](https://ft.tech) · [FtAi 平台](https://ftai.chat/) · [FtShare 金融数据开源社区](https://github.com/FtShare-Lab)
 
 ---
 
@@ -26,7 +26,7 @@
 
 ## 开放生态社区 · Open Ecosystem
 
-面向 LLM Agent 时代的开放金融数据、MCP、Agent Skills 与投研知识共建社区，请访问由非凸科技发起维护的 **[FtShare 开放社区 (`FtShare-Lab`)](https://github.com/FtShare-Lab)**：
+面向 AI 时代的金融数据、MCP、Agent Skills 与投研工作流共建社区，请访问由非凸科技发起维护的 **[FtShare 金融数据开源社区 (`FtShare-Lab`)](https://github.com/FtShare-Lab)**：
 
 * **金融数据接入**：[FTShare-MCP](https://github.com/FtShare-Lab/FTShare-MCP) · [FTShare-skill](https://github.com/FtShare-Lab/FTShare-skill) · [FTShare-python-sdk](https://github.com/FtShare-Lab/FTShare-python-sdk)
 * **投研工作流与可视化**：[FtShare_fincase](https://github.com/FtShare-Lab/FtShare_fincase) · [ft-tui-kit](https://github.com/FtShare-Lab/ft-tui-kit) · [AlphaDiverse](https://github.com/FtShare-Lab/AlphaDiverse)
